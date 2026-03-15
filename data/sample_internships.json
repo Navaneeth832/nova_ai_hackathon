@@ -1,0 +1,556 @@
+{
+  "job_descriptions": [
+    {
+      "id": 1,
+      "title": "Frontend Engineering Intern",
+      "description": "We are hiring a Frontend Engineering Intern. Must have strong experience with react, next.js, aws, git. Good to have machine learning, node, llm, python. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 2,
+      "title": "Backend Engineering Intern",
+      "description": "We are hiring a Backend Engineering Intern. Must have strong experience with next.js, git, fastapi, nlp. Good to have sql, python, react, rest. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 3,
+      "title": "Full-Stack Engineering Intern",
+      "description": "We are hiring a Full-Stack Engineering Intern. Must have strong experience with next.js, python, fastapi, tailwind. Good to have llm, rest, aws, docker. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 4,
+      "title": "AI Engineering Intern",
+      "description": "We are hiring a AI Engineering Intern. Must have strong experience with rest, node, git, next.js. Good to have python, react, api, llm. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 5,
+      "title": "ML Engineering Intern",
+      "description": "We are hiring a ML Engineering Intern. Must have strong experience with sql, node, testing, rest. Good to have fastapi, aws, nlp, machine learning. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 6,
+      "title": "Data Engineering Intern",
+      "description": "We are hiring a Data Engineering Intern. Must have strong experience with aws, api, rest, sql. Good to have fastapi, javascript, next.js, docker. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 7,
+      "title": "DevOps Intern",
+      "description": "We are hiring a DevOps Intern. Must have strong experience with rest, nlp, fastapi, react. Good to have git, aws, tailwind, node. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 8,
+      "title": "Cloud Engineering Intern",
+      "description": "We are hiring a Cloud Engineering Intern. Must have strong experience with testing, docker, llm, react. Good to have tailwind, fastapi, typescript, aws. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 9,
+      "title": "Mobile Engineering Intern",
+      "description": "We are hiring a Mobile Engineering Intern. Must have strong experience with aws, git, typescript, nlp. Good to have fastapi, javascript, docker, rest. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 10,
+      "title": "Product Engineering Intern",
+      "description": "We are hiring a Product Engineering Intern. Must have strong experience with aws, git, react, javascript. Good to have typescript, docker, nlp, sql. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 11,
+      "title": "Frontend Engineering Intern",
+      "description": "We are hiring a Frontend Engineering Intern. Must have strong experience with nlp, sql, python, tailwind. Good to have typescript, rest, git, docker. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 12,
+      "title": "Backend Engineering Intern",
+      "description": "We are hiring a Backend Engineering Intern. Must have strong experience with node, next.js, nlp, llm. Good to have fastapi, rest, typescript, python. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 13,
+      "title": "Full-Stack Engineering Intern",
+      "description": "We are hiring a Full-Stack Engineering Intern. Must have strong experience with rest, machine learning, javascript, nlp. Good to have fastapi, react, node, python. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 14,
+      "title": "AI Engineering Intern",
+      "description": "We are hiring a AI Engineering Intern. Must have strong experience with llm, javascript, sql, next.js. Good to have python, fastapi, react, docker. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 15,
+      "title": "ML Engineering Intern",
+      "description": "We are hiring a ML Engineering Intern. Must have strong experience with react, typescript, aws, sql. Good to have git, tailwind, javascript, llm. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 16,
+      "title": "Data Engineering Intern",
+      "description": "We are hiring a Data Engineering Intern. Must have strong experience with aws, fastapi, llm, python. Good to have docker, api, typescript, react. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 17,
+      "title": "DevOps Intern",
+      "description": "We are hiring a DevOps Intern. Must have strong experience with machine learning, docker, tailwind, api. Good to have next.js, sql, rest, python. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 18,
+      "title": "Cloud Engineering Intern",
+      "description": "We are hiring a Cloud Engineering Intern. Must have strong experience with testing, react, next.js, tailwind. Good to have python, aws, rest, docker. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 19,
+      "title": "Mobile Engineering Intern",
+      "description": "We are hiring a Mobile Engineering Intern. Must have strong experience with javascript, typescript, sql, python. Good to have git, api, react, nlp. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    },
+    {
+      "id": 20,
+      "title": "Product Engineering Intern",
+      "description": "We are hiring a Product Engineering Intern. Must have strong experience with testing, next.js, typescript, fastapi. Good to have machine learning, sql, javascript, rest. You will build production features, collaborate with mentors, and ship customer-facing software during the internship."
+    }
+  ],
+  "candidates": [
+    {
+      "username": "candidate1",
+      "profile_url": "https://github.com/candidate1",
+      "top_repositories": [
+        "project-1-1",
+        "project-1-2",
+        "project-1-3"
+      ],
+      "stars": 202,
+      "repo_descriptions": [
+        "Built an app using rest, node and sql with API integrations and tests",
+        "Built an app using node, sql and fastapi with API integrations and tests",
+        "Built an app using sql, fastapi and api with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate2",
+      "profile_url": "https://github.com/candidate2",
+      "top_repositories": [
+        "project-2-1",
+        "project-2-2",
+        "project-2-3"
+      ],
+      "stars": 157,
+      "repo_descriptions": [
+        "Built an app using sql, machine learning and rest with API integrations and tests",
+        "Built an app using machine learning, rest and next.js with API integrations and tests",
+        "Built an app using rest, next.js and typescript with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate3",
+      "profile_url": "https://github.com/candidate3",
+      "top_repositories": [
+        "project-3-1",
+        "project-3-2",
+        "project-3-3"
+      ],
+      "stars": 44,
+      "repo_descriptions": [
+        "Built an app using nlp, machine learning and python with API integrations and tests",
+        "Built an app using machine learning, python and testing with API integrations and tests",
+        "Built an app using python, testing and fastapi with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate4",
+      "profile_url": "https://github.com/candidate4",
+      "top_repositories": [
+        "project-4-1",
+        "project-4-2",
+        "project-4-3"
+      ],
+      "stars": 62,
+      "repo_descriptions": [
+        "Built an app using fastapi, docker and javascript with API integrations and tests",
+        "Built an app using docker, javascript and aws with API integrations and tests",
+        "Built an app using javascript, aws and typescript with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate5",
+      "profile_url": "https://github.com/candidate5",
+      "top_repositories": [
+        "project-5-1",
+        "project-5-2",
+        "project-5-3"
+      ],
+      "stars": 176,
+      "repo_descriptions": [
+        "Built an app using testing, git and fastapi with API integrations and tests",
+        "Built an app using git, fastapi and api with API integrations and tests",
+        "Built an app using fastapi, api and javascript with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate6",
+      "profile_url": "https://github.com/candidate6",
+      "top_repositories": [
+        "project-6-1",
+        "project-6-2",
+        "project-6-3"
+      ],
+      "stars": 162,
+      "repo_descriptions": [
+        "Built an app using javascript, testing and api with API integrations and tests",
+        "Built an app using testing, api and python with API integrations and tests",
+        "Built an app using api, python and machine learning with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate7",
+      "profile_url": "https://github.com/candidate7",
+      "top_repositories": [
+        "project-7-1",
+        "project-7-2",
+        "project-7-3"
+      ],
+      "stars": 164,
+      "repo_descriptions": [
+        "Built an app using next.js, api and node with API integrations and tests",
+        "Built an app using api, node and fastapi with API integrations and tests",
+        "Built an app using node, fastapi and sql with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate8",
+      "profile_url": "https://github.com/candidate8",
+      "top_repositories": [
+        "project-8-1",
+        "project-8-2",
+        "project-8-3"
+      ],
+      "stars": 309,
+      "repo_descriptions": [
+        "Built an app using llm, node and machine learning with API integrations and tests",
+        "Built an app using node, machine learning and nlp with API integrations and tests",
+        "Built an app using machine learning, nlp and git with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate9",
+      "profile_url": "https://github.com/candidate9",
+      "top_repositories": [
+        "project-9-1",
+        "project-9-2",
+        "project-9-3"
+      ],
+      "stars": 22,
+      "repo_descriptions": [
+        "Built an app using api, react and typescript with API integrations and tests",
+        "Built an app using react, typescript and node with API integrations and tests",
+        "Built an app using typescript, node and nlp with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate10",
+      "profile_url": "https://github.com/candidate10",
+      "top_repositories": [
+        "project-10-1",
+        "project-10-2",
+        "project-10-3"
+      ],
+      "stars": 37,
+      "repo_descriptions": [
+        "Built an app using javascript, docker and machine learning with API integrations and tests",
+        "Built an app using docker, machine learning and rest with API integrations and tests",
+        "Built an app using machine learning, rest and nlp with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate11",
+      "profile_url": "https://github.com/candidate11",
+      "top_repositories": [
+        "project-11-1",
+        "project-11-2",
+        "project-11-3"
+      ],
+      "stars": 286,
+      "repo_descriptions": [
+        "Built an app using typescript, aws and llm with API integrations and tests",
+        "Built an app using aws, llm and testing with API integrations and tests",
+        "Built an app using llm, testing and api with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate12",
+      "profile_url": "https://github.com/candidate12",
+      "top_repositories": [
+        "project-12-1",
+        "project-12-2",
+        "project-12-3"
+      ],
+      "stars": 179,
+      "repo_descriptions": [
+        "Built an app using tailwind, aws and docker with API integrations and tests",
+        "Built an app using aws, docker and machine learning with API integrations and tests",
+        "Built an app using docker, machine learning and python with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate13",
+      "profile_url": "https://github.com/candidate13",
+      "top_repositories": [
+        "project-13-1",
+        "project-13-2",
+        "project-13-3"
+      ],
+      "stars": 144,
+      "repo_descriptions": [
+        "Built an app using llm, python and nlp with API integrations and tests",
+        "Built an app using python, nlp and aws with API integrations and tests",
+        "Built an app using nlp, aws and tailwind with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate14",
+      "profile_url": "https://github.com/candidate14",
+      "top_repositories": [
+        "project-14-1",
+        "project-14-2",
+        "project-14-3"
+      ],
+      "stars": 168,
+      "repo_descriptions": [
+        "Built an app using nlp, typescript and node with API integrations and tests",
+        "Built an app using typescript, node and api with API integrations and tests",
+        "Built an app using node, api and llm with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate15",
+      "profile_url": "https://github.com/candidate15",
+      "top_repositories": [
+        "project-15-1",
+        "project-15-2",
+        "project-15-3"
+      ],
+      "stars": 279,
+      "repo_descriptions": [
+        "Built an app using typescript, rest and aws with API integrations and tests",
+        "Built an app using rest, aws and machine learning with API integrations and tests",
+        "Built an app using aws, machine learning and node with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate16",
+      "profile_url": "https://github.com/candidate16",
+      "top_repositories": [
+        "project-16-1",
+        "project-16-2",
+        "project-16-3"
+      ],
+      "stars": 344,
+      "repo_descriptions": [
+        "Built an app using sql, machine learning and api with API integrations and tests",
+        "Built an app using machine learning, api and javascript with API integrations and tests",
+        "Built an app using api, javascript and llm with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate17",
+      "profile_url": "https://github.com/candidate17",
+      "top_repositories": [
+        "project-17-1",
+        "project-17-2",
+        "project-17-3"
+      ],
+      "stars": 364,
+      "repo_descriptions": [
+        "Built an app using docker, llm and sql with API integrations and tests",
+        "Built an app using llm, sql and testing with API integrations and tests",
+        "Built an app using sql, testing and git with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate18",
+      "profile_url": "https://github.com/candidate18",
+      "top_repositories": [
+        "project-18-1",
+        "project-18-2",
+        "project-18-3"
+      ],
+      "stars": 419,
+      "repo_descriptions": [
+        "Built an app using aws, api and javascript with API integrations and tests",
+        "Built an app using api, javascript and docker with API integrations and tests",
+        "Built an app using javascript, docker and testing with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate19",
+      "profile_url": "https://github.com/candidate19",
+      "top_repositories": [
+        "project-19-1",
+        "project-19-2",
+        "project-19-3"
+      ],
+      "stars": 431,
+      "repo_descriptions": [
+        "Built an app using git, docker and python with API integrations and tests",
+        "Built an app using docker, python and llm with API integrations and tests",
+        "Built an app using python, llm and tailwind with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate20",
+      "profile_url": "https://github.com/candidate20",
+      "top_repositories": [
+        "project-20-1",
+        "project-20-2",
+        "project-20-3"
+      ],
+      "stars": 219,
+      "repo_descriptions": [
+        "Built an app using machine learning, next.js and tailwind with API integrations and tests",
+        "Built an app using next.js, tailwind and javascript with API integrations and tests",
+        "Built an app using tailwind, javascript and sql with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate21",
+      "profile_url": "https://github.com/candidate21",
+      "top_repositories": [
+        "project-21-1",
+        "project-21-2",
+        "project-21-3"
+      ],
+      "stars": 333,
+      "repo_descriptions": [
+        "Built an app using testing, aws and machine learning with API integrations and tests",
+        "Built an app using aws, machine learning and javascript with API integrations and tests",
+        "Built an app using machine learning, javascript and react with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate22",
+      "profile_url": "https://github.com/candidate22",
+      "top_repositories": [
+        "project-22-1",
+        "project-22-2",
+        "project-22-3"
+      ],
+      "stars": 281,
+      "repo_descriptions": [
+        "Built an app using fastapi, python and api with API integrations and tests",
+        "Built an app using python, api and rest with API integrations and tests",
+        "Built an app using api, rest and machine learning with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate23",
+      "profile_url": "https://github.com/candidate23",
+      "top_repositories": [
+        "project-23-1",
+        "project-23-2",
+        "project-23-3"
+      ],
+      "stars": 58,
+      "repo_descriptions": [
+        "Built an app using machine learning, nlp and javascript with API integrations and tests",
+        "Built an app using nlp, javascript and next.js with API integrations and tests",
+        "Built an app using javascript, next.js and python with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate24",
+      "profile_url": "https://github.com/candidate24",
+      "top_repositories": [
+        "project-24-1",
+        "project-24-2",
+        "project-24-3"
+      ],
+      "stars": 298,
+      "repo_descriptions": [
+        "Built an app using node, llm and git with API integrations and tests",
+        "Built an app using llm, git and aws with API integrations and tests",
+        "Built an app using git, aws and docker with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate25",
+      "profile_url": "https://github.com/candidate25",
+      "top_repositories": [
+        "project-25-1",
+        "project-25-2",
+        "project-25-3"
+      ],
+      "stars": 69,
+      "repo_descriptions": [
+        "Built an app using nlp, typescript and fastapi with API integrations and tests",
+        "Built an app using typescript, fastapi and sql with API integrations and tests",
+        "Built an app using fastapi, sql and testing with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate26",
+      "profile_url": "https://github.com/candidate26",
+      "top_repositories": [
+        "project-26-1",
+        "project-26-2",
+        "project-26-3"
+      ],
+      "stars": 90,
+      "repo_descriptions": [
+        "Built an app using api, typescript and sql with API integrations and tests",
+        "Built an app using typescript, sql and next.js with API integrations and tests",
+        "Built an app using sql, next.js and javascript with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate27",
+      "profile_url": "https://github.com/candidate27",
+      "top_repositories": [
+        "project-27-1",
+        "project-27-2",
+        "project-27-3"
+      ],
+      "stars": 169,
+      "repo_descriptions": [
+        "Built an app using fastapi, nlp and javascript with API integrations and tests",
+        "Built an app using nlp, javascript and sql with API integrations and tests",
+        "Built an app using javascript, sql and llm with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate28",
+      "profile_url": "https://github.com/candidate28",
+      "top_repositories": [
+        "project-28-1",
+        "project-28-2",
+        "project-28-3"
+      ],
+      "stars": 267,
+      "repo_descriptions": [
+        "Built an app using git, llm and node with API integrations and tests",
+        "Built an app using llm, node and machine learning with API integrations and tests",
+        "Built an app using node, machine learning and next.js with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate29",
+      "profile_url": "https://github.com/candidate29",
+      "top_repositories": [
+        "project-29-1",
+        "project-29-2",
+        "project-29-3"
+      ],
+      "stars": 310,
+      "repo_descriptions": [
+        "Built an app using fastapi, tailwind and machine learning with API integrations and tests",
+        "Built an app using tailwind, machine learning and nlp with API integrations and tests",
+        "Built an app using machine learning, nlp and llm with API integrations and tests"
+      ]
+    },
+    {
+      "username": "candidate30",
+      "profile_url": "https://github.com/candidate30",
+      "top_repositories": [
+        "project-30-1",
+        "project-30-2",
+        "project-30-3"
+      ],
+      "stars": 118,
+      "repo_descriptions": [
+        "Built an app using testing, fastapi and sql with API integrations and tests",
+        "Built an app using fastapi, sql and git with API integrations and tests",
+        "Built an app using sql, git and python with API integrations and tests"
+      ]
+    }
+  ]
+}
